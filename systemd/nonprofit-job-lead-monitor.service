@@ -1,0 +1,10 @@
+[Unit]
+Description=Nonprofit job lead monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/nonprofit-job-lead-monitor/app
+ExecStart=/usr/bin/python3 -m job_lead_monitor --config /opt/nonprofit-job-lead-monitor/config.json --max-report 30
+Nice=10

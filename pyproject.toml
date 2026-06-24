@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nonprofit-job-lead-monitor"
+version = "0.1.0"
+description = "A lightweight incremental job-lead monitor for nonprofit and mission-driven roles."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  { name = "Spencer Qiu" }
+]
+keywords = ["jobs", "nonprofit", "job-search", "monitor", "rss", "charity"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+  "Topic :: Utilities"
+]
+dependencies = []
+
+[project.scripts]
+nonprofit-job-lead-monitor = "job_lead_monitor.monitor:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

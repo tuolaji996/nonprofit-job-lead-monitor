@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Runtime state and generated reports
+data/
+state/
+reports/
+logs/
+downloaded_reports/
+
+# Local config may contain private search preferences.
+config.json
+.env

@@ -1,0 +1,12 @@
+[Unit]
+Description=Run nonprofit job lead monitor every 2 hours
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=2h
+RandomizedDelaySec=10min
+Persistent=true
+Unit=nonprofit-job-lead-monitor.service
+
+[Install]
+WantedBy=timers.target
